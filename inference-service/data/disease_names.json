@@ -1,0 +1,14 @@
+{
+  "_status": "Display names only. Bangla names need expert review before public release.",
+  "Bacterial_Leaf_Blight": {"en": "Bacterial Leaf Blight", "bn": "ব্যাকটেরিয়াজনিত পাতা পোড়া"},
+  "Brown_Spot": {"en": "Brown Spot", "bn": "বাদামী দাগ রোগ"},
+  "Healthy": {"en": "Healthy", "bn": "সুস্থ পাতা"},
+  "Leaf_Blast": {"en": "Leaf Blast", "bn": "পাতার ব্লাস্ট"},
+  "Leaf_Scald": {"en": "Leaf Scald", "bn": "পাতা ঝলসানো রোগ"},
+  "Leaf_Smut": {"en": "Leaf Smut", "bn": "পাতার কালো দাগ (লিফ স্মাট)"},
+  "Narrow_Brown_Spot": {"en": "Narrow Brown Spot", "bn": "সরু বাদামী দাগ রোগ"},
+  "Neck_Blast": {"en": "Neck Blast", "bn": "গলা ব্লাস্ট"},
+  "Rice_Hispa": {"en": "Rice Hispa", "bn": "ধানের হিসপা (পামরি পোকা)"},
+  "Sheath_Blight": {"en": "Sheath Blight", "bn": "খোলপচা রোগ"},
+  "Tungro": {"en": "Tungro", "bn": "টুংরো রোগ"}
+}
